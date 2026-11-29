@@ -20,10 +20,24 @@ public class KickAttack : MonoBehaviour
     private void Update()
     {
         _timer -= Time.deltaTime;
+        if (_timer <= 0)
+        {
+            gameObject.SetActive(false);
+        }
     }
 
     // ------------------------------------------------------------------------
     // Use a built-in Unity collision detection method...
     // Check if the colliding object has a Kickable component-
     //      if so, Kick it!
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        Kickable _kickable = collision.gameObject.GetComponent<Kickable>();
+        if (_kickable != null)
+        {
+            _kickable.Kick(_kickAmount);
+            Debug.Log("kicked item");
+        }
+
+    }
 }
