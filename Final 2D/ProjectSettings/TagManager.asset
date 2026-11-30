@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Ground
   - Kick
+  - Wall
   layers:
   - Default
   - TransparentFX

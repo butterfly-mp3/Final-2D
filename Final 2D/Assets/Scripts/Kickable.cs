@@ -36,7 +36,7 @@ public class Kickable : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
         //  If this object was kicked, explode.
-        if (_wasKicked && collision.gameObject.CompareTag("Ground"))
+        if (_wasKicked && (collision.gameObject.CompareTag("Ground") || collision.gameObject.CompareTag("Wall")))
         {
             Debug.Log("exploded");
             Explode();
