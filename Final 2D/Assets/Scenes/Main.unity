@@ -643,7 +643,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 199798515}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &199798514
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -902,7 +902,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 212698280}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &212698279
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1084,6 +1084,7 @@ MonoBehaviour:
   - {fileID: 1807903484}
   - {fileID: 732936506}
   - {fileID: 399713821}
+  _bgMusic: {fileID: 1821004261}
 --- !u!4 &269638588
 Transform:
   m_ObjectHideFlags: 0
@@ -1545,7 +1546,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 399713824}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!1 &431676893
 GameObject:
   m_ObjectHideFlags: 0
@@ -1735,7 +1736,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 445998822}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &445998821
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2421,7 +2422,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 605904580}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &605904579
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2604,7 +2605,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 606559252}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &606559251
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3252,7 +3253,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 660937565}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &660937564
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3435,7 +3436,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 684723794}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &684723793
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3799,7 +3800,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 732936508}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Rare
+  _rarity: 0
 --- !u!1 &773511134
 GameObject:
   m_ObjectHideFlags: 0
@@ -12691,7 +12692,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 815376400}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &815376399
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -13144,7 +13145,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 906164997}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!1001 &915183174
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13251,7 +13252,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 948562176}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &948562175
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -13434,7 +13435,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 968623229}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &968623228
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -13795,7 +13796,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1075496663}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &1075496662
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -13978,7 +13979,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1115474956}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &1115474955
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -14161,7 +14162,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1160634785}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &1160634784
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -14344,7 +14345,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1163398468}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &1163398467
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -14721,7 +14722,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1193778647}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &1193778646
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -15028,7 +15029,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1293773629}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Rare
+  _rarity: 0
 --- !u!1 &1306798627
 GameObject:
   m_ObjectHideFlags: 0
@@ -25272,7 +25273,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1360913793}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &1360913792
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -25675,7 +25676,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1466333546}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &1466333545
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -25995,7 +25996,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1498689362}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &1498689361
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -26381,7 +26382,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1605338777}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &1605338776
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -26564,7 +26565,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1609304441}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &1609304440
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -26884,7 +26885,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1718986530}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &1718986529
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -27411,7 +27412,162 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1807903486}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Rare
+  _rarity: 0
+--- !u!1 &1821004260
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1821004262}
+  - component: {fileID: 1821004261}
+  - component: {fileID: 1821004263}
+  m_Layer: 0
+  m_Name: Audio Source
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &1821004261
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1821004260}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: b471a32418be3411a879a800b02b0577, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &1821004262
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1821004260}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!169 &1821004263
+AudioLowPassFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1821004260}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_LowpassResonanceQ: 1.5
+  lowpassLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.022282856
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1834185482
 GameObject:
   m_ObjectHideFlags: 0
@@ -27598,7 +27754,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1840037287}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &1840037286
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -27781,7 +27937,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1864453057}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &1864453056
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -27964,7 +28120,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1918683099}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &1918683098
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -28413,7 +28569,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 1983873745}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!4 &1985382122 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7098456339745326463, guid: e51d38de83cea6a4cb09af0cf7eac257, type: 3}
@@ -28564,7 +28720,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 2112664804}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &2112664803
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -28747,7 +28903,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidBody: {fileID: 2139283451}
   _explosionVfxPrefab: {fileID: 8275334110005173992, guid: cb5639d6b8e7f57448e2886882858950, type: 3}
-  _rarity: Uncommon
+  _rarity: 0
 --- !u!61 &2139283450
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -28952,3 +29108,4 @@ SceneRoots:
   - {fileID: 629295609}
   - {fileID: 1306798629}
   - {fileID: 431676894}
+  - {fileID: 1821004262}
