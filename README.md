@@ -6,7 +6,8 @@
         *private List<ChecklistItemUI> _checklistItems = new List<ChecklistItemUI>();*
 
 ### Milestone 2
-TODO.
+1. Tell me about a technical problem you encountered while building your final and how you solved it.
+    I didn't really encounter any technical problems, due mostly to the fact that I had accidentally completed most of the milestone 2 requirements when doing milestone 1. However, a small hiccup I had was when I was trying to fix the player getting stuck to walls. I learned that it was the friction causing this effect, and that I could create a new physics material to fix the issue. When I tried to create the physics material though, I couldn't drag it into the rigidBody2D! Turns out I had accidentally created a 3D physics material, and I had to create a 2D physics material instead (which was buried fairly deep into context menus)
 
 ## Playtesting Reports
 ### Milestone 1
@@ -23,10 +24,10 @@ A few things missing:
 
 ### Milestone 2
 #### Report 1
-TODO.
+Hello! I like the approach of making it outdoors, and everything seems to work according to the rubric. However, the beer is stuck inside the tilemap and I can't find the mushroom anywhere. Other than that everything seems to be in place :D
 
 #### Report 2
-TODO.
+Hello! I noticed the same thing where the player would snag on the floor and I couldn't move unless I jumped. This could be for a few reasons, but if you have the player as a square collider it could be snagging on the tilemap. Everything else seems to work, though, so good job!
 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)

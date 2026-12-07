@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 1495104491853297148}
   - component: {fileID: 3852723379824295617}
   m_Layer: 0
-  m_Name: snail
+  m_Name: default item
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

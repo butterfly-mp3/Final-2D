@@ -15,6 +15,7 @@ public class Player : MonoBehaviour
     [SerializeField] private float _jump;
     [SerializeField] private float _jumpGravity;
     [SerializeField] private float _regularGravity;
+    [SerializeField] private float _terminalVelocity;
 
     private bool _facingLeft;
     private bool _isGrounded;
@@ -78,6 +79,11 @@ public class Player : MonoBehaviour
         else
         {
             _rigidbody.gravityScale = _regularGravity;
+        }
+
+        if (_rigidbody.linearVelocity.y < _terminalVelocity)
+        {
+            _rigidbody.linearVelocityY = _terminalVelocity;
         }
 
         if (Input.GetKeyDown("space"))
